@@ -7,3 +7,7 @@ edition = "2024"
 path = "src/lib.rs"
 
 # One [[bin]] per Rust solution; aoc.py appends these automatically.
+
+[[bin]]
+name = "y2026d7"
+path = "src/2026/day_7/soln.rs"
