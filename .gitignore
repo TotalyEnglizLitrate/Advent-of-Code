@@ -12,3 +12,6 @@ wheels/
 # Input files
 input*
 test_input*
+
+# Rust build output
+target/
