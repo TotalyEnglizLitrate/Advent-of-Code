@@ -11,3 +11,7 @@ path = "src/lib.rs"
 [[bin]]
 name = "y2026d7"
 path = "src/2026/day_7/soln.rs"
+
+[[bin]]
+name = "y2026d9"
+path = "src/2026/day_9/soln.rs"
